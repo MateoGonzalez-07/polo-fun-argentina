@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── SEO PRIMARIO ── -->
+  <title>Polo Fun Argentina | Clases de Polo y Experiencias Ecuestres en Buenos Aires</title>
+  <meta name="description" content="Viví el polo en Argentina. Polo Fun ofrece clases de equitación, técnica de polo, días de campo y transformación con caballos en Capilla del Señor, Buenos Aires. Para principiantes y avanzados.">
+  <meta name="keywords" content="polo argentina, clases de polo buenos aires, aprender polo, experiencia ecuestre argentina, polo fun, capilla del señor polo, polo turismo argentina, horse polo lessons argentina, polo buenos aires turismo">
+  <meta name="author" content="Pablo Avellaneda - Polo Fun Argentina">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://polofunargentina.com/">
+
+  <!-- ── OPEN GRAPH ── -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://polofunargentina.com/">
+  <meta property="og:title" content="Polo Fun Argentina | Clases de Polo y Experiencias Ecuestres">
+  <meta property="og:description" content="Aprendé polo o viví la experiencia ecuestre definitiva en Argentina. A 1 hora de Buenos Aires, en Capilla del Señor.">
+  <meta property="og:image" content="https://polofunargentina.com/images/og-image.jpg">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:site_name" content="Polo Fun Argentina">
+
+  <!-- ── TWITTER / X ── -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Polo Fun Argentina | Clases de Polo y Experiencias Ecuestres">
+  <meta name="twitter:description" content="Clases de polo y experiencias ecuestres en Buenos Aires. A 1 hora de la Ciudad.">
+  <meta name="twitter:image" content="https://polofunargentina.com/images/og-image.jpg">
+
+  <!-- ── SCHEMA.ORG JSON-LD ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Polo Fun Argentina",
+    "description": "Clases de polo, experiencias ecuestres y transformación con caballos en Capilla del Señor, Buenos Aires, Argentina.",
+    "url": "https://polofunargentina.com",
+    "telephone": "+5491122378952",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Capilla del Señor",
+      "addressRegion": "Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -34.3416547,
+      "longitude": -59.0779814
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Pablo Avellaneda"
+    },
+    "sameAs": [
+      "https://www.instagram.com/polo_fun/",
+      "https://www.instagram.com/avellanedapablook/"
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  }
+  </script>
+
+  <!-- ── FUENTES GOOGLE ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+
+  <!-- ── ESTILOS ── -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- ── FAVICON (placeholder) ── -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar__inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="navbar__logo" aria-label="Polo Fun Argentina - Inicio">
+        <img src="images/logo.png" alt="Polo Fun Argentina logo" onerror="this.style.display='none'">
+      </a>
+
+      <!-- Menú desktop -->
+      <nav aria-label="Navegación principal">
+        <ul class="navbar__menu">
+          <li><a href="#inicio"    data-i18n="nav_inicio">Inicio</a></li>
+          <li><a href="#quienes"   data-i18n="nav_quienes">Quiénes Somos</a></li>
+          <li><a href="#servicios" data-i18n="nav_servicios">Nuestros Servicios</a></li>
+          <li><a href="metodo.html" data-i18n="nav_metodo">El Método</a></li>
+          <li><a href="#contacto"  data-i18n="nav_contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acciones desktop -->
+      <div class="navbar__actions">
+        <!-- Selector de idioma -->
+        <div class="lang-switcher" aria-label="Cambiar idioma">
+          <button class="lang-btn active" data-lang="es" title="Español"><img src="images/flag-ar.png" alt="Español" class="flag-img"></button>
+          <button class="lang-btn" data-lang="pt" title="Português"><img src="images/flag-br.png" alt="Português" class="flag-img"></button>
+          <button class="lang-btn" data-lang="en" title="English"><img src="images/flag-us.png" alt="English" class="flag-img"></button>
+        </div>
+        <!-- CTA WhatsApp -->
+        <a href="https://wa.me/+5491122378952?text=Hola%20Polo%20Fun!%20Quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios"
+           class="btn btn-accent"
+           target="_blank" rel="noopener noreferrer"
+           data-i18n="nav_cta">
+          Reservá tu experiencia
+        </a>
+      </div>
+
+      <!-- Hamburger mobile -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menú móvil">
+    <ul class="mobile-menu__links">
+      <li><a href="#inicio"    data-i18n="nav_inicio">Inicio</a></li>
+      <li><a href="#quienes"   data-i18n="nav_quienes">Quiénes Somos</a></li>
+      <li><a href="#servicios" data-i18n="nav_servicios">Nuestros Servicios</a></li>
+      <li><a href="metodo.html" data-i18n="nav_metodo">El Método</a></li>
+      <li><a href="#contacto"  data-i18n="nav_contacto">Contacto</a></li>
+    </ul>
+    <div class="mobile-menu__footer">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="es" title="Español"><img src="images/flag-ar.png" alt="Español" class="flag-img"></button>
+        <button class="lang-btn" data-lang="pt" title="Português"><img src="images/flag-br.png" alt="Português" class="flag-img"></button>
+        <button class="lang-btn" data-lang="en" title="English"><img src="images/flag-us.png" alt="English" class="flag-img"></button>
+      </div>
+      <a href="https://wa.me/+5491122378952?text=Hola%20Polo%20Fun!%20Quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios"
+         class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer"
+         data-i18n="nav_cta">
+        Reservá tu experiencia
+      </a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section id="inicio" class="hero" aria-label="Sección principal">
+      <video class="hero-video" autoplay loop muted playsinline>
+        <source src="images/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-i18n="hero_eyebrow">Capilla del Señor · Buenos Aires</p>
+        <h1 data-i18n="hero_title">Viví el polo. <em>Sentí Argentina.</em></h1>
+        <p class="hero__subtitle" data-i18n="hero_subtitle">
+          Clases, experiencias y transformación con caballos en el corazón de Capilla del Señor.
+        </p>
+        <div class="hero__ctas">
+          <a href="#servicios" class="btn btn-accent" data-i18n="hero_cta1">Conocé nuestros programas</a>
+          <a href="https://wa.me/+5491122378952?text=Hola%20Polo%20Fun!%20Quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios"
+             class="btn btn-outline" target="_blank" rel="noopener noreferrer"
+             data-i18n="hero_cta2">Escribinos por WhatsApp</a>
+        </div>
+      </div>
+
+      <a href="#quienes" class="hero__scroll" aria-label="Ir a la siguiente sección">
+        <span data-i18n="hero_scroll">Descubrí más</span>
+        <span class="hero__scroll-arrow" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         QUIÉNES SOMOS
+         ============================================================ -->
+    <section id="quienes" class="about section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+
+          <!-- Imagen -->
+          <div class="about__image-wrap slide-in-left">
+            <img
+              src="images/pablo.jpg"
+              alt="Pablo Avellaneda, fundador de Polo Fun Argentina"
+              class="about__image"
+              loading="lazy"
+              width="480" height="600">
+            <div class="about__image-frame" aria-hidden="true"></div>
+            <div class="about__badge">
+              <span data-i18n="about_badge_years">20+ años</span>
+              <span data-i18n="about_badge_sub">de experiencia</span>
+            </div>
+          </div>
+
+          <!-- Contenido -->
+          <div class="about__content slide-in-right">
+            <span class="section-badge" data-i18n="badge_quienes">Nuestra Historia</span>
+            <h2 id="about-title" data-i18n="about_title">La pasión hecha escuela en el corazón de Capilla del Señor</h2>
+
+            <p class="about__text" data-i18n="about_text1">
+              Pablo Avellaneda es jugador profesional de polo con experiencia internacional en China, Irlanda, Colombia, Ecuador, Chile y Uruguay. Pero su mayor desafío no fue competir en el exterior — fue volver a Argentina y demostrar que el polo no tiene por qué ser un deporte de élite.
+            </p>
+            <p class="about__text" data-i18n="about_text2">
+              En Capilla del Señor, a menos de una hora de Buenos Aires, fundó Polo Fun con una misión simple: hacer que cualquier persona pueda vivir la magia del polo y la conexión con los caballos, sin importar su experiencia previa.
+            </p>
+
+            <blockquote class="about__quote" data-i18n="about_quote">
+              El polo no es para cualquiera... hasta que descubrís Polo Fun.
+            </blockquote>
+
+            <p class="about__founder-name" data-i18n="about_founder">Pablo Avellaneda</p>
+            <p class="about__founder-title" data-i18n="about_founder_title">Fundador &amp; Instructor Profesional</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         STATS
+         ============================================================ -->
+    <section class="stats-section" aria-label="Estadísticas">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item fade-in-up">
+            <div class="stat-number"
+                 data-counter="20" data-suffix="+"
+                 aria-label="20 años de experiencia">
+              0<span class="suffix">+</span>
+            </div>
+            <p class="stat-label" data-i18n="stat_years_label">Años de experiencia</p>
+          </div>
+          <div class="stat-item fade-in-up delay-2">
+            <div class="stat-number"
+                 data-counter="6" data-suffix=""
+                 aria-label="6 países">
+              0
+            </div>
+            <p class="stat-label" data-i18n="stat_countries_label">Países</p>
+          </div>
+          <div class="stat-item fade-in-up delay-3">
+            <div class="stat-number"
+                 data-counter="500" data-suffix="+"
+                 aria-label="Más de 500 alumnos">
+              0<span class="suffix">+</span>
+            </div>
+            <p class="stat-label" data-i18n="stat_students_label">Alumnos formados</p>
+          </div>
+          <div class="stat-item fade-in-up delay-4">
+            <div class="stat-number"
+                 data-counter="15" data-suffix=""
+                 aria-label="15 caballos propios">
+              0
+            </div>
+            <p class="stat-label" data-i18n="stat_horses_label">Caballos propios</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICIOS
+         ============================================================ -->
+    <section id="servicios" class="services section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-badge" data-i18n="badge_servicios">Nuestros Servicios</span>
+          <h2 id="services-title" data-i18n="services_title">Tres formas de vivir el polo</h2>
+          <p data-i18n="services_desc">Para principiantes o avanzados, turistas o locales — tenemos el programa perfecto para vos.</p>
+        </div>
+
+        <div class="services__grid">
+
+          <!-- Card 1: Curso de Equitación y Técnica -->
+          <article class="service-card card-featured glow-card fade-in-up delay-1" aria-labelledby="srv1-title">
+            <div class="card-badge" data-i18n="badge_principal">⭐ Curso Principal</div>
+            <span class="service-card__tag" data-i18n="srv1_tag">Jugadores</span>
+            <div class="service-card__icon" aria-hidden="true">
+              <!-- Icono: mallet de polo -->
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M6 26L22 6M22 6L26 10M22 6l-4 4" stroke-width="2"/>
+                <circle cx="8" cy="24" r="3"/>
+                <path d="M11 21l8-8" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 id="srv1-title" data-i18n="srv1_title">Curso de Equitación y Técnica de Polo</h3>
+            <p class="service-card__desc" data-i18n="srv1_desc">
+              Para jugadores que quieren llevar su juego al siguiente nivel. Trabajamos swing, equitación, táctica y la conexión con el caballo.
+            </p>
+            <ul class="service-card__list" aria-label="Incluye">
+              <li data-i18n="srv1_li1">Caballos, canchas y equipamiento incluido</li>
+              <li data-i18n="srv1_li2">Instructor profesional con experiencia internacional</li>
+              <li data-i18n="srv1_li3">Clases individuales o grupales</li>
+              <li data-i18n="srv1_li4">Para jugadores de 0 a 3 goles de hándicap</li>
+            </ul>
+            <div class="card-footer">
+              <a href="https://wa.me/+5491122378952?text=Hola%20Polo%20Fun!%20Quiero%20reservar%20una%20clase%20de%20equitaci%C3%B3n%20y%20t%C3%A9cnica"
+                 class="btn btn-primary"
+                 id="btn-reserva-equitacion"
+                 target="_blank" rel="noopener noreferrer"
+                 data-i18n="srv1_cta">
+                Quiero mejorar mi juego
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Experiencias -->
+          <article class="service-card glow-card fade-in-up delay-2" aria-labelledby="srv2-title">
+            <span class="service-card__tag" data-i18n="srv2_tag">Turistas &amp; Empresas</span>
+            <div class="service-card__icon" aria-hidden="true">
+              <!-- Icono: sol/campo -->
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="16" cy="16" r="5"/>
+                <path d="M16 4v4M16 24v4M4 16H8M24 16h4M7 7l3 3M22 22l3 3M7 25l3-3M22 10l3-3"/>
+              </svg>
+            </div>
+            <h3 id="srv2-title" data-i18n="srv2_title">Experiencias y Días de Campo</h3>
+            <p class="service-card__desc" data-i18n="srv2_desc">
+              Viví un día de polo auténtico en el campo, sin experiencia previa. Ideal para turistas, empresas y grupos que buscan algo diferente.
+            </p>
+            <ul class="service-card__list" aria-label="Incluye">
+              <li data-i18n="srv2_li1">Introducción al polo y cabalgata guiada</li>
+              <li data-i18n="srv2_li2">Almuerzo y merienda típica argentina</li>
+              <li data-i18n="srv2_li3">Perfecto para team building corporativo</li>
+              <li data-i18n="srv2_li4">A 1 hora de Buenos Aires</li>
+            </ul>
+            <div class="card-footer">
+              <a href="https://wa.me/+5491122378952?text=Hola%20Polo%20Fun!%20Quiero%20reservar%20un%20d%C3%ADa%20de%20campo"
+                 class="btn btn-primary"
+                 id="btn-reserva-experiencia"
+                 target="_blank" rel="noopener noreferrer"
+                 data-i18n="srv2_cta">
+                Reservá tu día de campo
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: Sanación con Caballos -->
+          <article class="service-card glow-card fade-in-up delay-3" aria-labelledby="srv3-title">
+            <span class="service-card__tag" data-i18n="srv3_tag">Desarrollo Personal</span>
+            <div class="service-card__icon" aria-hidden="true">
+              <!-- Icono: corazón/conexión -->
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 28s-12-7.5-12-15a7 7 0 0114 0 7 7 0 0114 0c0 7.5-12 15-16 15z" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 id="srv3-title" data-i18n="srv3_title">Sanación con Caballos – Encuentro Grupal</h3>
+            <p class="service-card__desc" data-i18n="srv3_desc">
+              Un programa de desarrollo personal donde los caballos actúan como espejos emocionales. Sin experiencia ecuestre necesaria.
+            </p>
+            <ul class="service-card__list" aria-label="Incluye">
+              <li data-i18n="srv3_li1">Metodología probada de coaching equino</li>
+              <li data-i18n="srv3_li2">Para individuos, equipos y empresas</li>
+              <li data-i18n="srv3_li3">Facilitadores certificados</li>
+              <li data-i18n="srv3_li4">Sin experiencia ecuestre requerida</li>
+            </ul>
+            <div class="card-footer">
+              <a href="https://wa.me/+5491122378952?text=Hola%20Polo%20Fun!%20Quiero%20saber%20m%C3%A1s%20sobre%20transformaci%C3%B3n%20con%20caballos"
+                 class="btn btn-primary"
+                 id="btn-reserva-transformacion"
+                 target="_blank" rel="noopener noreferrer"
+                 data-i18n="srv3_cta">
+                Quiero saber más
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CÓMO TRABAJAMOS (feature-grid)
+         ============================================================ -->
+    <section id="como-trabajamos" class="como-trabajamos" aria-labelledby="como-trabajamos-title">
+      <!-- Video de fondo -->
+      <video class="section-bg-video" autoplay loop muted playsinline>
+        <source src="images/metodo-bg.mp4" type="video/mp4">
+      </video>
+      <div class="section-bg-overlay"></div>
+
+      <div class="container" style="position: relative; z-index: 2;">
+        <div class="section-header fade-in-up">
+          <span class="section-badge on-dark" data-i18n="badge_metodo">Metodología</span>
+          <h2 id="como-trabajamos-title" data-i18n="metodo_titulo">Nuestro Método</h2>
+          <p data-i18n="metodo_subtitulo">Cuatro pilares que transforman cada sesión en una experiencia única.</p>
+        </div>
+
+        <div class="feature-grid">
+
+          <div class="feature-card fade-in-up delay-1">
+            <div class="feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="feat1_titulo">Aprendizaje progresivo</h3>
+            <p data-i18n="feat1_desc">Desde cero o desde donde estés. Sin presiones, a tu ritmo.</p>
+          </div>
+
+          <div class="feature-card fade-in-up delay-2">
+            <div class="feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="feat2_titulo">Caballos como maestros</h3>
+            <p data-i18n="feat2_desc">El animal como herramienta de enseñanza y espejo emocional.</p>
+          </div>
+
+          <div class="feature-card fade-in-up delay-3">
+            <div class="feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h3 data-i18n="feat3_titulo">Sin estructura propia</h3>
+            <p data-i18n="feat3_desc">Ponemos los caballos, la cancha y el equipamiento. Vos solo venís a disfrutar.</p>
+          </div>
+
+          <div class="feature-card fade-in-up delay-4">
+            <div class="feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 data-i18n="feat4_titulo">Comunidad y pasión</h3>
+            <p data-i18n="feat4_desc">Más que clases, un estilo de vida. Una comunidad de personas que comparten la misma pasión.</p>
+          </div>
+
+        </div>
+
+        <div class="como-trabajamos__cta fade-in-up">
+          <a href="metodo.html" class="btn btn-accent" data-i18n="method_cta">Conocé el método completo</a>
+        </div>
+      </div><!-- /container -->
+    </section>
+
+    <!-- ============================================================
+         POR QUÉ POLO FUN
+         ============================================================ -->
+    <section class="why-section section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-badge" data-i18n="badge_ventajas">Nuestras Ventajas</span>
+          <h2 id="why-title" data-i18n="why_title">Todo lo que necesitás, sin complicaciones</h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-item glow-card fade-in-up delay-1">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zM9 12l2 2 4-4"/></svg>
+            </div>
+            <div class="why-item__body">
+              <h4 data-i18n="why1_title">Sin caballos propios</h4>
+              <p data-i18n="why1_text">Todo el equipamiento y los caballos son nuestros. Vos solo traés las ganas.</p>
+            </div>
+          </div>
+
+          <div class="why-item glow-card fade-in-up delay-2">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="why-item__body">
+              <h4 data-i18n="why2_title">Sin experiencia previa</h4>
+              <p data-i18n="why2_text">Nuestros programas están diseñados para recibirte desde cero, con paciencia y pedagogía.</p>
+            </div>
+          </div>
+
+          <div class="why-item glow-card fade-in-up delay-3">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="why-item__body">
+              <h4 data-i18n="why3_title">A 1 hora de Buenos Aires</h4>
+              <p data-i18n="why3_text">Nos encontramos en Capilla del Señor — un escape perfecto al campo.</p>
+            </div>
+          </div>
+
+          <div class="why-item glow-card fade-in-up delay-1">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            </div>
+            <div class="why-item__body">
+              <h4 data-i18n="why4_title">Precio accesible</h4>
+              <p data-i18n="why4_text">Calidad profesional sin los precios de club privado. El polo democratizado.</p>
+            </div>
+          </div>
+
+          <div class="why-item glow-card fade-in-up delay-2">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg>
+            </div>
+            <div class="why-item__body">
+              <h4 data-i18n="why5_title">Instructor internacional</h4>
+              <p data-i18n="why5_text">Pablo jugó y enseñó polo en 6 países. Su experiencia es tu ventaja.</p>
+            </div>
+          </div>
+
+          <div class="why-item glow-card fade-in-up delay-3">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="why-item__body">
+              <h4 data-i18n="why6_title">Experiencia auténtica</h4>
+              <p data-i18n="why6_text">No es un show para turistas. Es polo real, en campo real, con caballos reales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GALERÍA
+         ============================================================ -->
+    <section class="gallery-section section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-badge" data-i18n="badge_galeria">Galería</span>
+          <h2 id="gallery-title" data-i18n="gallery_title">Viví antes de llegar</h2>
+          <p data-i18n="gallery_subtitle">Cada imagen es una historia real. Próximamente, la tuya.</p>
+        </div>
+
+        <div class="gallery-grid" role="list">
+
+          <div class="gallery-item fade-in" role="listitem">
+            <img src="images/gallery-1.jpg"
+                 alt="Partido de polo en campo abierto — Polo Fun Argentina"
+                 loading="lazy" width="1200" height="700">
+            <div class="gallery-item__overlay" aria-hidden="true">
+              <div class="gallery-item__text">
+                <small data-i18n="gallery_img1_cat">Polo</small>
+                <span data-i18n="gallery_img1_txt">Partido de polo en campo abierto</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in delay-1" role="listitem">
+            <img src="images/gallery-2.jpg"
+                 alt="Técnica de swing con mallet de polo — Polo Fun Argentina"
+                 loading="lazy" width="800" height="600">
+            <div class="gallery-item__overlay" aria-hidden="true">
+              <div class="gallery-item__text">
+                <small data-i18n="gallery_img2_cat">Técnica</small>
+                <span data-i18n="gallery_img2_txt">Perfeccionando el swing con mallet</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in delay-2" role="listitem">
+            <img src="images/gallery-3.jpg"
+                 alt="Galope en la pampa argentina — Polo Fun Argentina"
+                 loading="lazy" width="800" height="600">
+            <div class="gallery-item__overlay" aria-hidden="true">
+              <div class="gallery-item__text">
+                <small data-i18n="gallery_img3_cat">Libertad</small>
+                <span data-i18n="gallery_img3_txt">Galope en la pampa argentina</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in delay-3" role="listitem">
+            <img src="images/gallery-4.jpg"
+                 alt="Día de campo con almuerzo típico argentino — Polo Fun Argentina"
+                 loading="lazy" width="800" height="600">
+            <div class="gallery-item__overlay" aria-hidden="true">
+              <div class="gallery-item__text">
+                <small data-i18n="gallery_img4_cat">Experiencia</small>
+                <span data-i18n="gallery_img4_txt">Día de campo con almuerzo típico</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in delay-4" role="listitem">
+            <img src="images/gallery-5.jpg"
+                 alt="La conexión entre jinete y caballo — Polo Fun Argentina"
+                 loading="lazy" width="800" height="600">
+            <div class="gallery-item__overlay" aria-hidden="true">
+              <div class="gallery-item__text">
+                <small data-i18n="gallery_img5_cat">Conexión</small>
+                <span data-i18n="gallery_img5_txt">La conexión entre jinete y caballo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-in delay-5" role="listitem">
+            <img src="images/gallery-6.jpg"
+                 alt="Atardecer en el polo club — Polo Fun Argentina"
+                 loading="lazy" width="800" height="600">
+            <div class="gallery-item__overlay" aria-hidden="true">
+              <div class="gallery-item__text">
+                <small data-i18n="gallery_img6_cat">Atardecer</small>
+                <span data-i18n="gallery_img6_txt">Atardecer en el polo club</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACTO (fusionado: CTA + Mapa)
+         ============================================================ -->
+    <section id="contacto" class="contacto-section" aria-labelledby="contacto-title">
+      <div class="container">
+
+        <!-- Badge + Título CTA -->
+        <div class="contacto-header">
+          <span class="section-badge" data-i18n="badge_contacto">Encontranos</span>
+          <h2 id="contacto-title" data-i18n="cta_final_titulo">¿Listos para vivir esta experiencia?</h2>
+          <p class="contacto-subtitulo" data-i18n="cta_subtitulo">
+            Estamos a 1 hora de Buenos Aires, en Capilla del Señor. Escribinos y coordinamos tu visita.
+          </p>
+        </div>
+
+        <!-- Grid: CTA + Mapa -->
+        <div class="contacto-grid">
+
+          <!-- Columna izquierda: CTA -->
+          <div class="contacto-info">
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/+5491122378952?text=Hola%20Polo%20Fun!%20Quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios"
+               target="_blank" rel="noopener noreferrer"
+               class="btn-whatsapp-main">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              <span data-i18n="cta_whatsapp_btn">Escribinos por WhatsApp</span>
+            </a>
+
+            <!-- Info de contacto adicional -->
+            <div class="contacto-detalles">
+
+              <!-- Teléfono -->
+              <div class="contacto-detalle-item">
+                <div class="contacto-detalle-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="detalle-label" data-i18n="contacto_tel_label">Teléfono / WhatsApp</p>
+                  <a href="tel:+5491122378952" class="detalle-valor">+54 9 11 2237-8952</a>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="contacto-detalle-item">
+                <div class="contacto-detalle-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="detalle-label" data-i18n="contacto_email_label">Email</p>
+                  <a href="mailto:info@polofunargentina.com" class="detalle-valor">info@polofunargentina.com</a>
+                </div>
+              </div>
+
+              <!-- Horario -->
+              <div class="contacto-detalle-item">
+                <div class="contacto-detalle-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="detalle-label" data-i18n="contacto_horario_label">Horario de atención</p>
+                  <p class="detalle-valor" data-i18n="contacto_horario_valor">Lunes a Domingo · 8:00 – 18:00 hs</p>
+                </div>
+              </div>
+
+              <!-- Reseñas — link a Google Maps -->
+              <div class="contacto-detalle-item contacto-resenas">
+                <div class="contacto-detalle-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="detalle-label" data-i18n="contacto_resenas_label">Reseñas en Google</p>
+                  <div class="resenas-estrellas" aria-label="5 estrellas de 5">
+                    <span class="estrellas">★★★★★</span>
+                    <span class="resenas-score">4.9 / 5 · 48 reseñas</span>
+                  </div>
+                  <a
+                    href="https://www.google.com/maps/place/Capilla+Del+Senor+Polo+Club/@-34.3416547,-59.0779814,15z"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="detalle-valor detalle-link"
+                    data-i18n="contacto_resenas_link"
+                  >Ver todas las reseñas en Google Maps →</a>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Redes sociales -->
+            <div class="contacto-redes">
+              <p data-i18n="seguinos_label">Seguinos en Instagram</p>
+              <div class="redes-links">
+                <a href="https://www.instagram.com/polo_fun/" target="_blank" rel="noopener noreferrer" class="red-link">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                  @polo_fun
+                </a>
+                <a href="https://www.instagram.com/avellanedapablook/" target="_blank" rel="noopener noreferrer" class="red-link">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                  @avellanedapablook
+                </a>
+              </div>
+            </div>
+
+            <!-- Dirección -->
+            <div class="contacto-direccion">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Capilla del Señor Polo Club, Buenos Aires, Argentina</span>
+            </div>
+
+          </div>
+
+          <!-- Columna derecha: Mapa -->
+          <div class="contacto-mapa">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3291.5!2d-59.0779814!3d-34.3416547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bb78f3af3302eb%3A0x7d62612cbd5fd20f!2sCapilla%20Del%20Senor%20Polo%20Club!5e0!3m2!1ses!2sar!4v1"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Polo Fun Argentina - Capilla del Señor Polo Club">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER CON VIDEO DE FONDO
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <!-- Video de fondo -->
+    <video class="footer-bg-video" autoplay loop muted playsinline>
+      <source src="images/footer-bg.mp4" type="video/mp4">
+    </video>
+    <div class="footer-bg-overlay"></div>
+
+    <!-- Contenido en panel oscuro -->
+    <div class="footer-inner">
+      <div class="footer-panel">
+
+        <!-- Logo -->
+        <img src="images/logo.png" alt="Polo Fun Argentina" class="footer-logo" loading="lazy">
+
+        <!-- Navegación -->
+        <nav class="footer-nav" aria-label="Pie de página">
+          <a href="#inicio"     data-i18n="nav_inicio">Inicio</a>
+          <a href="#quienes"    data-i18n="nav_quienes">Quiénes Somos</a>
+          <a href="#servicios"  data-i18n="nav_servicios">Nuestros Servicios</a>
+          <a href="metodo.html" data-i18n="nav_metodo">El Método</a>
+          <a href="#contacto"   data-i18n="nav_contacto">Contacto</a>
+        </nav>
+
+        <!-- Selector de idioma -->
+        <div class="lang-switcher footer-lang" aria-label="Cambiar idioma">
+          <button class="lang-btn active" data-lang="es" title="Español"><img src="images/flag-ar.png" alt="Español" class="flag-img"></button>
+          <button class="lang-btn" data-lang="pt" title="Português"><img src="images/flag-br.png" alt="Português" class="flag-img"></button>
+          <button class="lang-btn" data-lang="en" title="English"><img src="images/flag-us.png" alt="English" class="flag-img"></button>
+        </div>
+
+        <!-- Redes sociales -->
+        <div class="footer-redes">
+          <a href="https://www.instagram.com/polo_fun/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @polo_fun">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/avellanedapablook/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @avellanedapablook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Copyright + dirección -->
+        <div class="footer-bottom">
+          <p>Capilla del Señor Polo Club, Buenos Aires, Argentina</p>
+          <p data-i18n="footer_legal">© 2026 Polo Fun Argentina. Todos los derechos reservados.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       WHATSAPP FLOTANTE
+       ============================================================ -->
+  <div class="whatsapp-float" aria-label="Contactar por WhatsApp">
+    <a href="https://wa.me/+5491122378952?text=Hola%20Polo%20Fun!%20Quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios"
+       class="whatsapp-float__btn"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Abrir WhatsApp — Polo Fun Argentina">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.570-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <!-- ── SCRIPTS ── -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
